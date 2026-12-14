@@ -5,83 +5,145 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Impulse - Ecommerce website template</title>
-    <link rel="stylesheet" href="variables.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Public/variables.css">
+    <link rel="stylesheet" href="Public/style.css">
 </head>
 
 <body>
+    <!-- 1. Thanh thông báo -->
     <div class="announcement">
         <p class="announcement-item">
             <strong>FREE SHIPPING</strong> on all orders over $100
         </p>
         <p class="announcement-item">
-            <strong>HASSLEW-FREE RETURNS</strong> 30-day postage paid returns
+            <strong>HASSLE-FREE RETURNS</strong> 30-day postage paid returns
         </p>
     </div>
 
-    <div class="hero">
-        <div class="utility-bar">
-            <nav class="utility-left" aria-label="Support links">
-                <a href="sustainability.html">Sustainability</a>
-                <a href="garmentcare.html">Garment Care</a>
-                <a href="findastore.html">Find a Store</a>
-                <a href="customercare.html">Customer Care</a>
-            </nav>
-            <div class="utility-right">
-                <a href="https://www.instagram.com/">
-                    <img src="icons/instagram.png" alt="Instagram">
-                </a>
-                <a href="https://www.facebook.com/">
-                    <img src="icons/facebook.png" alt="Facebook">
-                </a>
-                <a href="https://www.youtube.com/">
-                    <img src="icons/youtube.png" alt="youtube">
-                </a>
-                <a href="https://www.tiktok.com/">
-                    <img src="icons/tiktok.png" alt="tiktok">
-                </a>
-                <button type="button">Việt Nam (USD)</button>
+    <!-- 2. Nội dung chính của trang -->
+    <main class="site-main">
+        <section class="hero" aria-labelledby="hero-title">
+            <!-- 2.1. Đầu trang: tiện ích, menu điện thoại và menu chính -->
+            <header class="site-header">
+                <div class="utility-bar">
+                    <nav class="utility-left" aria-label="Support links">
+                        <a href="sustainability.html">Sustainability</a>
+                        <a href="garmentcare.html">Garment Care</a>
+                        <a href="findastore.html">Find a Store</a>
+                        <a href="customercare.html">Customer Care</a>
+                    </nav>
+                    <div class="utility-right">
+                        <a href="https://www.instagram.com/">
+                            <img src="Public/Images/icons/instagram.png" alt="Instagram">
+                        </a>
+                        <a href="https://www.facebook.com/">
+                            <img src="Public/Images/icons/facebook.png" alt="Facebook">
+                        </a>
+                        <a href="https://www.youtube.com/">
+                            <img src="Public/Images/icons/youtube.png" alt="youtube">
+                        </a>
+                        <a href="https://www.tiktok.com/">
+                            <img src="Public/Images/icons/tiktok.png" alt="tiktok">
+                        </a>
+                        <button type="button">Việt Nam (USD)</button>
+                    </div>
+                </div>
+
+                <details class="mobile-menu">
+                    <summary aria-label="hero-right-menu">☰</summary>
+                    <nav>
+                        <a href="sustainability.html">Sustainability</a>
+                        <a href="garmentcare.html">Garment Care</a>
+                        <a href="findastore.html">Find a Store</a>
+                        <a href="customercare.html">Customer Care</a>
+                        <a href="new.html">New</a>
+                        <a href="clothing.html">Clothing</a>
+                        <a href="sale.html">Sale</a>
+                        <a href="lookbook.html">The Lookbook</a>
+                        <a href="journal.html">Journal</a>
+                        <a href="theme-features.html">Theme Features</a>
+                    </nav>
+                </details>
+
+                <nav class="main-menu" aria-label="mainmenu">
+                    <a class="menu-search menu-icon-link" href="search.html" aria-label="Search">
+                        <span class="menu-icon icon-search" aria-hidden="true"></span>
+                    </a>
+
+                    <div class="menu-group menu-left">
+                        <a href="new.html">New</a>
+                        <a href="clothing.html">Clothing</a>
+                        <a href="sale.html">Sale</a>
+                    </div>
+
+                    <a class="brand" href="index.html">IMPULSE</a>
+
+                    <div class="menu-group menu-right">
+                        <a href="lookbook.html">The Lookbook</a>
+                        <a href="journal.html">Journal</a>
+                        <a href="theme-features.html">Theme Features</a>
+                    </div>
+
+                    <div class="menu-actions">
+                        <a class="menu-icon-link" href="account.html" aria-label="Account">
+                            <span class="menu-icon icon-account" aria-hidden="true"></span>
+                        </a>
+                        <a class="menu-icon-link" href="cart.html" aria-label="Cart">
+                            <span class="menu-icon icon-bag" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </nav>
+            </header>
+
+            <!-- 2.2. Ảnh tự co theo chiều rộng; dấu + lấy khung ảnh làm mốc -->
+            <div class="hero-media">
+                <img class="hero-image" src="Public/Images/hero.webp" width="1200" height="754"
+                    alt="Ba người mẫu giới thiệu bộ sưu tập thời trang linen" fetchpriority="high">
+
+                <div class="hero-hotspot-layer">
+                    <details class="hero-hotspot hero-hotspot-riva">
+                        <summary aria-label="The Riva Tank">+</summary>
+                        <div class="hotspot-card">
+                            <strong>The Riva Tank</strong><br>
+                            $62<br>
+                            <a href="riva-tank.html">View Product →</a>
+                        </div>
+                    </details>
+
+                    <details class="hero-hotspot hero-hotspot-lena">
+                        <summary aria-label="The Lena Midi">+</summary>
+                        <div class="hotspot-card">
+                            <strong>The Lena Midi</strong><br>
+                            $168<br>
+                            <a href="lena-midi.html">View Product →</a>
+                        </div>
+                    </details>
+
+                    <details class="hero-hotspot hero-hotspot-cami">
+                        <summary aria-label="The Cami">+</summary>
+                        <div class="hotspot-card">
+                            <strong>The Cami</strong><br>
+                            $58<br>
+                            <a href="cami.html">View Product →</a>
+                        </div>
+                    </details>
+                </div>
             </div>
-        </div>
-        <header class="site-header">
-            <nav class="main-menu" aria-label="mainmenu">
-                <a class="menu-search menu-icon-link" href="search.html" aria-label="Search">
-                    <span class="menu-icon icon-search" aria-hidden="true"></span>
-                </a>
 
-                <div class="menu-group menu-left">
-                    <a href="new.html">New</a>
-                    <a href="clothing.html">Clothing</a>
-                    <a href="sale.html">Sale</a>
-                </div>
+            <!-- 2.3. Tiêu đề, mô tả và nút mua sắm -->
+            <div class="hero-content">
+                <h1 class="hero-title" id="hero-title">Easy by design</h1>
+                <p class="hero-description">Soft texture, effortless movement, warm-weather pieces designed to be worn on
+                    repeat.</p>
+                <a class="hero-button" href="clothing.html">SHOP LINEN</a>
+            </div>
 
-                <a class="brand" href="index.html">IMPULSE</a>
-
-                <div class="menu-group menu-right">
-                    <a href="lookbook.html">The Lookbook</a>
-                    <a href="journal.html">Journal</a>
-                    <a href="theme-features.html">Theme Features</a>
-                </div>
-
-                <div class="menu-actions">
-                    <a class="menu-icon-link" href="account.html" aria-label="Account">
-                        <span class="menu-icon icon-account" aria-hidden="true"></span>
-                    </a>
-                    <a class="menu-icon-link" href="cart.html" aria-label="Cart">
-                        <span class="menu-icon icon-bag" aria-hidden="true"></span>
-                    </a>
-                </div>
-            </nav>
-        </header>
-
-        <section class="hero-content">
-            <h1 class="hero-title">Easy by design</h1>
-            <p class="hero-description">Soft texture, effortless movement, warm-weather pieces designed to be worn on
-                repeat.</p>
-            <a class="hero-button">SHOP LINEN</a>
         </section>
-    </div>
+    </main>
+
+    <!-- 3. Chân trang -->
     <footer class="site-footer">
+        <!-- Bốn nhóm nội dung: Shop, Company, Help và Newsletter -->
         <div class="footer-main">
             <nav class="footer-column" aria-label="Shop">
                 <h2 class="footer-title">Shop</h2>
@@ -118,21 +180,22 @@
 
                 <div class="footer-social">
                     <a href="https://www.instagram.com/">
-                        <img src="icons/instagram.png" alt="Instagram">
+                        <img src="Public/Images/icons/instagram.png" alt="Instagram">
                     </a>
                     <a href="https://www.facebook.com/">
-                        <img src="icons/facebook.png" alt="Facebook">
+                        <img src="Public/Images/icons/facebook.png" alt="Facebook">
                     </a>
                     <a href="https://www.youtube.com/">
-                        <img src="icons/youtube.png" alt="YouTube">
+                        <img src="Public/Images/icons/youtube.png" alt="YouTube">
                     </a>
                     <a href="https://www.tiktok.com/">
-                        <img src="icons/tiktok.png" alt="TikTok">
+                        <img src="Public/Images/icons/tiktok.png" alt="TikTok">
                     </a>
                 </div>
             </div>
         </div>
 
+        <!-- Thông tin bản quyền -->
         <div class="footer-bottom">
             <p class="footer-credit">&copy; 2026 IMPULSE</p>
         </div>
