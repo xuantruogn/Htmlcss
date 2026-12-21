@@ -1,0 +1,25 @@
+/* Tablet */
+@media (768px <= width < 1350px) {
+    .hero {
+        --size-hero: 1.75rem;
+        --hero-bottom: 2.5rem;
+    }
+}
+
+@media (width < 768px) {
+    .hero {
+        --size-hero: 1.5rem;
+        --hero-bottom: 2rem;
+        grid-template-columns: 100% 100%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+
+    .hero > div {
+        scroll-snap-align: start;
+    }
+
+    .hero > div > span {
+        width: 85%;
+    }
+}

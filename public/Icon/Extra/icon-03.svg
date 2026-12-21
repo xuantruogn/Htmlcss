@@ -1,0 +1,11 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width='2.4rem'
+  viewBox="0 0 16 12"
+  fill="none"
+>
+  <path
+    d="M0.125 0.375H15.875V1.5H0.125V0.375ZM0.125 5.4375H15.875V6.5625H0.125V5.4375ZM0.125 10.5H15.875V11.625H0.125V10.5Z"
+    fill="currentColor"
+  />
+</svg>
