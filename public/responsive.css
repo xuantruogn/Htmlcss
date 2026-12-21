@@ -1,15 +1,13 @@
 /* Tablet */
-@media (768px <= width < 1350px) {
+@media (48em <= width < 84.375em) {
     .hero {
         --size-hero: 1.75rem;
-        --hero-bottom: 2.5rem;
     }
 }
 
-@media (width < 768px) {
+@media (width < 48em) {
     .hero {
         --size-hero: 1.5rem;
-        --hero-bottom: 2rem;
         grid-template-columns: 100% 100%;
         overflow-x: auto;
         scroll-snap-type: x mandatory;
@@ -21,5 +19,127 @@
 
     .hero > div > span {
         width: 85%;
+    }
+}
+
+/* Shop the look */
+@media (62em <= width < 84.375em) {
+    .look-items > * {
+        width: 22%;
+    }
+}
+
+@media (width < 62em) {
+    .shopthelook {
+        padding: 4vh 5% 3vh;
+    }
+
+    .shopthelook > h2 {
+        font-size: 1.625rem;
+        width: 100%;
+    }
+
+    .flannellast {
+        margin-left: 0;
+    }
+
+    .look-items {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+
+    .look-items > * {
+        width: 38%;
+        scroll-snap-align: start;
+    }
+}
+
+@media (width < 48em) {
+    .shopthelook {
+        min-height: 95vh;
+    }
+
+    .shopthelook > h2 {
+        width: 85%;
+    }
+}
+
+/* Best Seller */
+@media (width < 30em) {
+    .bestseller {
+        padding: 8% 5%;
+    }
+
+    .best-seller-top {
+        gap: 0.5rem 0.875rem;
+        margin-bottom: 1rem;
+    }
+
+    .best-seller-top label {
+        font-size: 0.75rem;
+    }
+
+    .bestseller .meanbsl {
+        width: 100%;
+    }
+}
+
+/* From Nature */
+@media (width < 48em) {
+    .nature-background {
+        display: none;
+    }
+
+    .nature-item {
+        width: 100%;
+        height: 70vh;
+    }
+}
+
+@media (48em <= width < 84.375em) {
+    .bestseller .meanbsl {
+        width: 36%;
+    }
+}
+
+@media (width < 48em) {
+    .feature {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .collection {
+        grid-template-columns: 100%;
+    }
+
+    .main-collection-left {
+        padding: 6%;
+    }
+
+    .main-collection-left > button {
+        position: static;
+        transform: none;
+        align-self: center;
+    }
+
+    .main-collection-left label {
+        font-size: 1.5rem;
+    }
+
+    .main-collection-right img {
+        height: 65vh;
+    }
+
+    .look-items > * {
+        width: 65%;
+    }
+
+    .shopthelook .flannel {
+        padding: 3%;
+    }
+}
+
+@media (30em <= width < 48em) {
+    .bestseller .meanbsl {
+        width: 60%;
     }
 }

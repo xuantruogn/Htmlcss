@@ -37,7 +37,7 @@
                 <li><a href="#feature">Face Lotion</a></li>
               </ul>
             </div>
-            <img src="public/Images/flanner_files/image_1463471.jpg" alt="">
+            <img src="public/Images/flanner_files/image_1463471.jpg" alt="" />
             <span>DESSERT LIME COLLECTION</span>
           </details>
           <a href="#collection">Collections</a>
@@ -49,9 +49,9 @@
               <div class="theme-panel-right">
                 <input type="radio" name="themepanel" id="tpn1" checked />
                 <label for="tpn1">Home</label>
-                <input type="radio" name="themepanel" id="tpn2"/>
+                <input type="radio" name="themepanel" id="tpn2" />
                 <label for="tpn2">Product page</label>
-                <input type="radio" name="themepanel" id="tpn3"/>
+                <input type="radio" name="themepanel" id="tpn3" />
                 <label for="tpn3">Section</label>
               </div>
               <div class="theme-panel-left">
@@ -63,27 +63,28 @@
                   <a href="https://xo-line.myshopify.com/pages/home-5">Home Story</a>
                 </div>
                 <div class="meantpn">
-                  <a href="https://xo-line.myshopify.com/products/line-beauty-metafields">Product informations exended carousel</a>
-                  <a href="https://xo-line.myshopify.com/products/lemon-myrtle-body-lotion-3">Product informations carousel</a>
-                  <a href="https://xo-line.myshopify.com/products/everyday-laundry-wash">Product informations stacked</a>
+                  <a href="https://xo-line.myshopify.com/products/line-beauty-metafields">Product information extended carousel</a>
+                  <a href="https://xo-line.myshopify.com/products/lemon-myrtle-body-lotion-3">Product information carousel</a>
+                  <a href="https://xo-line.myshopify.com/products/everyday-laundry-wash">Product information stacked</a>
                 </div>
                 <div class="meantpn">
                   <a href="https://xo-line.myshopify.com/pages/image-banner">Image banner</a>
                   <a href="https://xo-line.myshopify.com/pages/rich-text">Rich text</a>
                   <a href="https://xo-line.myshopify.com/pages/page-title">Page title</a>
                   <a href="https://xo-line.myshopify.com/pages/shop-the-look">Shop the look</a>
-                  <a href="https://xo-line.myshopify.com/pages/multi-column">Multi clumn</a>
+                  <a href="https://xo-line.myshopify.com/pages/multi-column">Multi-column</a>
                   <a href="https://xo-line.myshopify.com/pages/video">Video</a>
                   <a href="https://xo-line.myshopify.com/pages/countdown">Countdown</a>
-                  <a href="https://xo-line.myshopify.com/pages/hotspot">Hospot</a>
+                  <a href="https://xo-line.myshopify.com/pages/hotspot">Hotspot</a>
                   <a href="https://xo-line.myshopify.com/pages/marquee">Marquee</a>
                 </div>
+              </div>
+              <div class="img-header-2">
+                <img src="public/Images/flanner_files/preset-desktop-style-1.webp" alt="" />
+                <span>Line - Premium theme by Xoxo</span>
+              </div>
             </div>
-            <div class="img-header-2">
-              <img src="public/Images/flanner_files/preset-desktop-style-1.webp" alt=""> <span>Line - Predium them by Xoxo</span>
-            </div>
-            </div>
-            </details>
+          </details>
         </nav>
         <div class="xo-header-center">
           <a class="xo-logo" href="./Index.html">
@@ -105,10 +106,10 @@
             <img src="public/Icon/search.svg" alt="" />
             <span>Search for your thing...</span>
           </button>
-          <button class="language" type="button">
-            <span>English</span>
-            <img src="public/Icon/chevron-down.svg" alt="" />
-          </button>
+          <select id="footer-region" name="country">
+            <option value="EN">English</option>
+            <option value="VN" selected>Vietnam</option>
+          </select>
           <button class="account" type="button">
             <img src="public/Icon/account.svg" alt="account" />
           </button>
@@ -122,22 +123,31 @@
       <main class="main">
         <section class="hero" aria-label="Highlights">
           <div class="xo-main-banner-1">
-            <button class="hero-shopall-1" type="button" onclick="location.href='https://xo-line.myshopify.com/collections/blue-cypress-collection'">
+            <button
+              class="hero-shopall-1"
+              type="button"
+              onclick="location.href='https://xo-line.myshopify.com/collections/blue-cypress-collection'"
+            >
               <span>Shop all</span>
             </button>
             <img src="public/Images/Hero/image-1463355.jpg" alt="" />
             <span>Avoid family politics and pick a gift everyone can get behind.</span>
           </div>
           <div class="xo-main-banner-2">
-            <button class="hero-shopall-2" type="button" onclick="location.href='https://xo-line.myshopify.com/collections/all'">
+            <button
+              class="hero-shopall-2"
+              type="button"
+              onclick="location.href='https://xo-line.myshopify.com/collections/all'"
+            >
               <span>Shop all</span>
             </button>
             <img src="public/Images/Hero/image_1463360.jpg" alt="" />
             <span>Subtle comforts. Buttery soft macadamia</span>
           </div>
         </section>
+
         <section class="feature" id="feature" aria-label="Featured products">
-          <h1>Enjoy our fearture Product</h1>
+          <h1>Enjoy our featured products</h1>
           <div class="xo-productcard-1">
             <img class="prd1-1" src="public/Images/Products/small-perfume-4.jpg" alt="" />
             <img
@@ -227,6 +237,7 @@
             <span>$50.00</span>
           </div>
         </section>
+
         <section class="collection" id="collection" aria-label="Collections">
           <nav class="main-collection-left">
             <input type="radio" name="collection" id="clt1" checked />
@@ -241,6 +252,13 @@
             <label for="clt5">Sun Protection</label>
             <input type="radio" name="collection" id="clt6" />
             <label for="clt6">Specialized Skincare</label>
+            <button
+              class="allcollection"
+              type="button"
+              onclick="location.href='https://xo-line.myshopify.com/collections/all'"
+            >
+              <span>All Collections</span>
+            </button>
           </nav>
           <div class="main-collection-right">
             <div class="meanclt">
@@ -270,19 +288,24 @@
           </div>
         </section>
 
-        <section class="shopthelook" aria-label="From Stimulate">
-          <div class="flannel">
-            <img src="public/Images/Products/hairwash-5.jpg" alt="" />
-            <a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a>
-            <span>$34.00</span>
+        <section class="shopthelook" aria-labelledby="look-title">
+          <img class="look-background" src="public/Images/Other/3c22ba174792343.64a8402074fa8_1_optimized.jpg" alt="" />
+          <h1 id="look-title">Stimulate senses with hydrate moisturiser formulated with unique native citrus fruit</h1>
+          <div class="look-items">
+            <div class="flannel">
+              <img src="public/Images/Products/hairwash-5.jpg" alt="" />
+              <a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a>
+              <span>$34.00</span>
+            </div>
+            <img src="public/Images/flanner_files/image_1463356_optimized.webp" alt="" />
+            <div class="flannellast">
+              <img src="public/Images/flanner_files/9ebb13174792343.64a8402075de5_2_optimized.webp" alt="" />
+            </div>
           </div>
-          <img src="public/Images/flanner_files/image_1463356_optimized.webp" alt=""/>
-          <img src="public/Images/flanner_files/9ebb13174792343.64a8402075de5_2_optimized.webp" alt=""/>
         </section>
 
         <section class="bestseller" aria-label="From Best Seller">
-
-         <nav class="best-seller-top">
+          <nav class="best-seller-top">
             <input type="radio" name="bestseller" id="bsl1" checked />
             <label for="bsl1">NATURE</label>
             <input type="radio" name="bestseller" id="bsl2" />
@@ -293,62 +316,208 @@
             <label for="bsl4">SOPIE</label>
           </nav>
 
-           <div class="bestseller-bottom">
-
+          <div class="bestseller-bottom">
             <div class="meanbsl">
               <img class="bsl-nature" src="public/Images/Products/gel-cream_5.jpg" alt="" />
-              <img class="bsl-nature" src="public/Images/Products/gel-cream-1.jpg" alt="" hidden/>
-              
+              <img class="bsl-nature" src="public/Images/Products/gel-cream-1.jpg" alt="" hidden />
               <span><a href="https://xo-line.myshopify.com/products/randicuer-body-meta">HYDRA GLOW GEL CREAM</a></span>
               <span>$94.00</span>
             </div>
 
             <div class="meanbsl">
               <img class="leave" src="public/Images/Products/hairwash-5.jpg" alt="" />
-              <img class="leave" src="public/Images/Products/hairwash-6.jpg" alt="" hidden/>
-              
+              <img class="leave" src="public/Images/Products/hairwash-6.jpg" alt="" hidden />
               <span><a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a></span>
               <span>$34.00</span>
             </div>
 
             <div class="meanbsl">
-              <img class="diamond" src="public/Images/Products/hairwash-5.jpg" alt="" />
-              <img class="diamond" src="public/Images/Products/hairwash-7.jpg" alt="" hidden/>
-              
+              <img class="diamond" src="public/Images/Products/hairwash-7.jpg" alt="" />
+              <img class="diamond" src="public/Images/Products/hairwash-5.jpg" alt="" hidden />
               <span><a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a></span>
               <span>$34.00</span>
             </div>
 
             <div class="meanbsl">
               <img class="sopie" src="public/Images/Products/small-perfume-4.jpg" alt="" />
-              <img class="sopie" src="public/Images/Products/small-perfume-5.jpg" alt="" hidden/>
-              
+              <img class="sopie" src="public/Images/Products/small-perfume-5.jpg" alt="" hidden />
               <span><a href="https://xo-line.myshopify.com/search?q=Rozu+Large+Perfume">ROZU LARGE PERFUME</a></span>
               <span>$324.00</span>
             </div>
-
-            </div>
-
+          </div>
         </section>
 
         <section class="nature" aria-label="From Nature">
-          <img class="natureimg1" src="public/Images/flanner_files/041f12205036573.66b39b8f3306d_1_optimized.webp" alt="">
-          <span>From Nature</span>
-          <img class="natureimg2" src="public/Images/flanner_files/collection-list-2_1.webp" alt="">
-          <span><a href="https://xo-line.myshopify.com/collections/blue-cypress-collection">Blue Cypress Collection</a></span>
-          <img class="natureimg3" src="public/Images/flanner_files/collection-list-3_1.webp" alt="">
-          <span><a href="https://xo-line.myshopify.com/collections/featured-product">Boro Cypra Sweet</a></span>
-          <button class="nature-shopall-1" type="button" onclick="location.href='https://xo-line.myshopify.com/collections/boro-cypra'">
-              <span>Shop all</span>
-            </button>
+          <div class="nature-background">
+            <img src="public/Images/Blog/blog-img-7.jpg" alt="" />
+          </div>
+          <div class="nature-list">
+            <div class="nature-item">
+              <img class="natureimg1" src="public/Images/Other/041f12205036573.66b39b8f3306d_1_optimized.jpg" alt="" />
+              <span>From Nature</span>
+              <button
+                class="nature-shopall-1"
+                type="button"
+                onclick="location.href='https://xo-line.myshopify.com/collections/boro-cypra'"
+              >
+                <span>Shop all</span>
+              </button>
+            </div>
+            <div class="nature-item">
+              <img class="natureimg2" src="public/Images/Blog/blog-img-12.jpg" alt="" />
+              <span><a href="https://xo-line.myshopify.com/collections/blue-cypress-collection">Blue Cypress Collection</a></span>
+            </div>
+            <div class="nature-item">
+              <img class="natureimg3" src="public/Images/Blog/blog-img-13.jpg" alt="" />
+              <span><a href="https://xo-line.myshopify.com/collections/featured-product">Boro Cypra Sweet</a></span>
+            </div>
+          </div>
         </section>
-        
-        <section class="feedback" aria-label="Client feedback">
 
+        <section class="warning" aria-label="client warning">
+          <div class="warning-left">
+            <img class="wimg1" src="public/Images/flanner_files/image_1463367_optimized.webp" alt="" />
+            <img class="wimg2" src="public/Images/flanner_files/image_1463358_optimized.webp" alt="" />
+            <img class="wimg3" src="public/Images/flanner_files/image_1463360_optimized.webp" alt="" />
+          </div>
+          <div class="warning-right">
+            <h2>Our formulations are cruelty-free</h2>
+            <p>
+              From coastal rainforests to the Red Centre, our challenging climate tends to weed out all but
+              the most vital plants. The indigenous people of this land have long known the benefits of the
+              natives our products feature. Leif reflects Australia, its sunny outlook and obscure flora. We
+              hero key native.
+            </p>
+            <button class="aboutus" type="button" onclick="location.href='https://xo-line.myshopify.com/pages/about'">
+              <span>ABOUT US</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="feedback" aria-label="Client feedback">
+          <div class="fb-left">
+            <h2>Client Feedback</h2>
+          </div>
+           <div class="accountfeedback">
+              <img src="public/Images/flanner_files/Avatar_2.webp" alt="" />
+              <span>Annette Black Coordinator</span>
+              <p>
+                “I've been so shocked at how well my skin is reacting to your products! Thank you so much
+                for creating your beautiful, natural, organic, environmentally friendly skin care products.
+                I can't wait to order them full size!”
+              </p>
+            </div>
+          <div class="fb-right">
+            <img src="public/Images/flanner_files/1516862492_optimized_499a95ea-50a7-48e9-be3e-b628887c3c79.webp" alt="" />
+          </div>
+        </section>
+
+        <section class="social" aria-label="Client social">
+          <div class="social-img">
+            <img src="public/Images/flanner_files/Change_img_optimized.webp" alt="" />
+            <img src="public/Images/flanner_files/Change_img_optimized_1.webp" alt="" />
+            <img src="public/Images/flanner_files/Change_img_1__optimized.webp" alt="" />
+            <img src="public/Images/flanner_files/Change_img_2__optimized.webp" alt="" />
+            <img src="public/Images/flanner_files/Change_img_3__optimized.webp" alt="" />
+          </div>
+          <a href="https://xo-line.myshopify.com/pages/about">EXPLORE MORE</a>
+          <div class="offer">
+            <div class="o1">
+              <h2>Recyclable</h2>
+              <p>All packaging is eco-conscious.</p>
+            </div>
+            <div class="o2">
+              <h2>Fast & Free Shipping</h2>
+              <p>Doorstep delivery to most of the US.</p>
+            </div>
+            <div class="o3">
+              <h2>Natural</h2>
+              <p>We only use the finest natural ingredients.</p>
+            </div>
+          </div>
         </section>
       </main>
 
-      <footer class="xo-footer"></footer>
+      <footer class="xo-footer">
+        <div class="footer-top">
+          <div class="footer-info">
+            <a href="./Index.html">
+              <img src="public/Images/flanner_files/logo-line(1).svg" alt="XO Line" />
+            </a>
+            <address>
+              <p>2/28 Ngõ 93 Hoàng Văn Thái, Hanoi, Vietnam</p>
+              <a href="tel:+84989745698">+84989745698</a>
+            </address>
+          </div>
+
+          <nav class="footer-menu" aria-label="Footer Store">
+            <h2>STORE</h2>
+            <ul>
+              <li><a href="./Index.html">Home</a></li>
+              <li><a href="https://xo-line.myshopify.com/pages/about">About</a></li>
+              <li><a href="https://xo-line.myshopify.com/blogs/news">Journal</a></li>
+              <li><a href="https://xo-line.myshopify.com/pages/contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-menu" aria-label="Footer Shop">
+            <h2>SHOP</h2>
+            <ul>
+              <li><a href="https://xo-line.myshopify.com/collections/all">Shop all</a></li>
+              <li><a href="https://xo-line.myshopify.com/pages/shop-the-look">Lookbook</a></li>
+              <li><a href="https://xo-line.myshopify.com/collections">Collections</a></li>
+              <li><a href="#feature">Featured</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-menu" aria-label="Footer Collections">
+            <h2>COLLECTIONS</h2>
+            <ul>
+              <li><a href="https://xo-line.myshopify.com/collections/blue-cypress-collection">Bath</a></li>
+              <li><a href="https://xo-line.myshopify.com/collections/boronia-collection">Shampoo</a></li>
+              <li><a href="https://xo-line.myshopify.com/collections/featured-product">Cream</a></li>
+              <li><a href="https://xo-line.myshopify.com/collections/lemon-myrtle">Sanitizer</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-menu" aria-label="Footer Help">
+            <h2>HELP</h2>
+            <ul>
+              <li><a href="https://xo-line.myshopify.com/pages/contact">Contact</a></li>
+              <li><a href="https://xo-line.myshopify.com/account/login">Login &amp; Account</a></li>
+              <li><a href="https://xo-line.myshopify.com/policies/shipping-policy">Shipping Policy</a></li>
+              <li><a href="https://xo-line.myshopify.com/policies/refund-policy">Refund Policy</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <div role="group" class="footer-social" aria-label="Social media">
+            <span>Facebook</span>
+            <span>Twitter</span>
+            <span>Instagram</span>
+          </div>
+
+          <p class="footer-copyright">&copy; 2026, <a href="https://xo-line.myshopify.com/">XO Line</a> - <a href="https://www.shopify.com/?utm_campaign=poweredby&amp;utm_medium=shopify&amp;utm_source=onlinestore">Powered by Shopify</a></p>
+
+          <div class="footer-country">
+            <label for="footer-region">Country/region</label>
+            <select id="footer-region" name="country">
+              <option value="US">United States (USD $)</option>
+              <option value="VN" selected>Vietnam (USD $)</option>
+            </select>
+          </div>
+
+          <ul class="footer-payment" aria-label="Payment methods">
+            <li>Visa</li>
+            <li>Mastercard</li>
+            <li>American Express</li>
+            <li>PayPal</li>
+            <li>Diners Club</li>
+            <li>Discover</li>
+          </ul>
+        </div>
+      </footer>
     </div>
   </body>
 </html>

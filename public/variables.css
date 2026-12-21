@@ -1,13 +1,14 @@
 :root {
-    --color-background: #41382c;
-    --color-text: #f8fcfd;
-    --color-link: #a1b3c2;
-    --color-link-hover: #5fb4a0;
-    --hero-text: #fff;
+    --color-background: #ffffff;
+    --color-text: #000000;
+    --color-link: #000000;
+    --color-link-hover: #78c9b6;
+    --hero-text: #ffffff;
     --hero-shade: rgb(0 0 0 / 22%);
     --button-bg: #fff;
     --button-text: #111;
     --button-radius: 0;
+    --button-padding: 0.85em 1.7em;
 
     --font-body: "Inter", Arial, sans-serif;
     --font-heading: "Tenor Sans", Arial, sans-serif;
@@ -16,5 +17,4 @@
     --size-button: 0.875rem;
     --weight-regular: 400;
     --weight-semibold: 600;
-
 }
