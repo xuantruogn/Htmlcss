@@ -9,41 +9,44 @@
     <link rel="stylesheet" href="public/variables.css" />
     <link rel="stylesheet" href="public/style.css" />
     <link rel="stylesheet" href="public/responsive.css" />
+    <script src="public/script.js" defer></script>
   </head>
   <body>
     <div class="xo-content">
       <header class="xo-header">
         <nav class="xo-header-left">
-          <details class="shop-menu">
+          <details class="shop-menu" name="header-menu">
             <summary>Shop all</summary>
-            <div class="shop-panel">
-              <a href="#feature">View all</a>
-              <p>Shop by collection</p>
-              <ul>
-                <li><a href="https://xo-line.myshopify.com/collections/dessert-lime-collection">Dessert Lime</a></li>
-                <li><a href="https://xo-line.myshopify.com/collections/flannel-flower-collection">Flannel Flower Collection</a></li>
-                <li><a href="https://xo-line.myshopify.com/collections/wild-rosella-collection">Wild Rosella Collection</a></li>
-                <li><a href="https://xo-line.myshopify.com/collections/blue-cypress-collection">Blue Cypress Collection</a></li>
-                <li><a href="https://xo-line.myshopify.com/collections/lemon-myrtle-collection">Lemon Myrtle Collection</a></li>
-                <li><a href="https://xo-line.myshopify.com/collections/boronia-collection">Boronia Collection</a></li>
-              </ul>
-              <p>Shop by categories</p>
-              <ul>
-                <li><a href="#feature">Body Cleanser</a></li>
-                <li><a href="#feature">Body Lotion</a></li>
-                <li><a href="#feature">Hand Repair</a></li>
-                <li><a href="#feature">Hair Care</a></li>
-                <li><a href="#feature">Nail Care</a></li>
-                <li><a href="#feature">Face Lotion</a></li>
-              </ul>
+            <div class="shopall-dropdown">
+              <div class="shop-panel">
+                <a href="#feature">View all</a>
+                <p>Shop by collection</p>
+                <ul>
+                  <li><a href="https://xo-line.myshopify.com/collections/dessert-lime-collection">Dessert Lime</a></li>
+                  <li><a href="https://xo-line.myshopify.com/collections/flannel-flower-collection">Flannel Flower Collection</a></li>
+                  <li><a href="https://xo-line.myshopify.com/collections/wild-rosella-collection">Wild Rosella Collection</a></li>
+                  <li><a href="https://xo-line.myshopify.com/collections/blue-cypress-collection">Blue Cypress Collection</a></li>
+                  <li><a href="https://xo-line.myshopify.com/collections/lemon-myrtle-collection">Lemon Myrtle Collection</a></li>
+                  <li><a href="https://xo-line.myshopify.com/collections/boronia-collection">Boronia Collection</a></li>
+                </ul>
+                <p>Shop by categories</p>
+                <ul>
+                  <li><a href="#feature">Body Cleanser</a></li>
+                  <li><a href="#feature">Body Lotion</a></li>
+                  <li><a href="#feature">Hand Repair</a></li>
+                  <li><a href="#feature">Hair Care</a></li>
+                  <li><a href="#feature">Nail Care</a></li>
+                  <li><a href="#feature">Face Lotion</a></li>
+                </ul>
+              </div>
+              <img src="public/Images/flanner_files/image_1463471.jpg" alt="" />
+              <span>DESSERT LIME COLLECTION</span>
             </div>
-            <img src="public/Images/flanner_files/image_1463471.jpg" alt="" />
-            <span>DESSERT LIME COLLECTION</span>
           </details>
           <a href="#collection">Collections</a>
           <a href="https://xo-line.myshopify.com/blogs/news">Articles</a>
           <a href="https://xo-line.myshopify.com/pages/about">About us</a>
-          <details class="menu-theme-feature">
+          <details class="menu-theme-feature" name="header-menu">
             <summary>Theme features</summary>
             <div class="theme-panel">
               <div class="theme-panel-right">
@@ -118,6 +121,9 @@
             <span>(0)</span>
           </button>
         </div>
+        <div class="search-panel">
+            <input type="search" placeholder="Search for your thing..." />
+        </div>
       </header>
 
       <main class="main">
@@ -156,6 +162,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/lemon-myrtle-hand-wash">PURE ESSENCE SMALL PERFUME</a></span>
             <span>$50.00</span>
           </div>
@@ -167,6 +185,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/damascan-body-cleanser">RADIANCE BOOST SERUM</a></span>
             <span>$50.00</span>
           </div>
@@ -178,6 +208,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/damascan-body-metafields">SOFT SKIN LARGE FACE WASH</a></span>
             <span>$78.00</span>
           </div>
@@ -189,6 +231,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/everyday-laundry-wash">CLOUD MIST TONER</a></span>
             <span>$50.00</span>
           </div>
@@ -200,6 +254,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/lillypilly-eucalyptus-hand-wash">HYDRATE SERUM</a></span>
             <span>$50.00</span>
           </div>
@@ -211,6 +277,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/coriander-body-cleanser">HYDRA MIST TONER</a></span>
             <span>$50.00</span>
           </div>
@@ -222,6 +300,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/line-beauty-metafields">PURE DEW FACE WASH</a></span>
             <span>$50.00</span>
           </div>
@@ -233,6 +323,18 @@
               alt=""
               hidden
             />
+            <div class="product-actions">
+              <button class="add-cart" type="button" aria-label="Add to cart" title="Add to cart">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-add-cart"></use>
+                </svg>
+              </button>
+              <button class="quick-view" type="button" aria-label="Quick view" title="Quick view">
+                <svg width="24" height="24" aria-hidden="true" focusable="false">
+                  <use href="#icon-quick-view"></use>
+                </svg>
+              </button>
+            </div>
             <span><a href="https://xo-line.myshopify.com/products/randicuer-body-meta">HYDRA GLOW GEL CREAM</a></span>
             <span>$50.00</span>
           </div>
@@ -372,6 +474,9 @@
               <span><a href="https://xo-line.myshopify.com/collections/featured-product">Boro Cypra Sweet</a></span>
             </div>
           </div>
+
+          <button class="nature-prev" type="button" aria-label="Previous slide">←</button>
+          <button class="nature-next" type="button" aria-label="Next slide">→</button>
         </section>
 
         <section class="warning" aria-label="client warning">
@@ -413,6 +518,7 @@
         </section>
 
         <section class="social" aria-label="Client social">
+          <h1>Follow us on Instagram</h1>
           <div class="social-img">
             <img src="public/Images/flanner_files/Change_img_optimized.webp" alt="" />
             <img src="public/Images/flanner_files/Change_img_optimized_1.webp" alt="" />
@@ -421,7 +527,8 @@
             <img src="public/Images/flanner_files/Change_img_3__optimized.webp" alt="" />
           </div>
           <a href="https://xo-line.myshopify.com/pages/about">EXPLORE MORE</a>
-          <div class="offer">
+        </section>
+        <section class="offer">
             <div class="o1">
               <h2>Recyclable</h2>
               <p>All packaging is eco-conscious.</p>
@@ -434,12 +541,11 @@
               <h2>Natural</h2>
               <p>We only use the finest natural ingredients.</p>
             </div>
-          </div>
         </section>
       </main>
 
       <footer class="xo-footer">
-        <div class="footer-top">
+        <section class="footer-left">
           <div class="footer-info">
             <a href="./Index.html">
               <img src="public/Images/flanner_files/logo-line(1).svg" alt="XO Line" />
@@ -449,7 +555,8 @@
               <a href="tel:+84989745698">+84989745698</a>
             </address>
           </div>
-
+        </section>
+        <div class="footer-right">
           <nav class="footer-menu" aria-label="Footer Store">
             <h2>STORE</h2>
             <ul>
@@ -459,7 +566,6 @@
               <li><a href="https://xo-line.myshopify.com/pages/contact">Contact</a></li>
             </ul>
           </nav>
-
           <nav class="footer-menu" aria-label="Footer Shop">
             <h2>SHOP</h2>
             <ul>
@@ -490,34 +596,65 @@
             </ul>
           </nav>
         </div>
-
         <div class="footer-bottom">
           <div role="group" class="footer-social" aria-label="Social media">
-            <span>Facebook</span>
-            <span>Twitter</span>
-            <span>Instagram</span>
+            <img src="public/Images/footer/facebook.svg" alt="Facebook" />
+            <img src="public/Images/footer/x.svg" alt="X" />
+            <img src="public/Images/footer/instagram.svg" alt="Instagram" />
           </div>
-
-          <p class="footer-copyright">&copy; 2026, <a href="https://xo-line.myshopify.com/">XO Line</a> - <a href="https://www.shopify.com/?utm_campaign=poweredby&amp;utm_medium=shopify&amp;utm_source=onlinestore">Powered by Shopify</a></p>
-
-          <div class="footer-country">
-            <label for="footer-region">Country/region</label>
-            <select id="footer-region" name="country">
-              <option value="US">United States (USD $)</option>
-              <option value="VN" selected>Vietnam (USD $)</option>
-            </select>
-          </div>
-
-          <ul class="footer-payment" aria-label="Payment methods">
-            <li>Visa</li>
-            <li>Mastercard</li>
-            <li>American Express</li>
-            <li>PayPal</li>
-            <li>Diners Club</li>
-            <li>Discover</li>
-          </ul>
         </div>
+        <div class="none-footer"></div>
       </footer>
     </div>
+    <svg xmlns="http://www.w3.org/2000/svg" display="none" aria-hidden="true">
+      <symbol id="icon-add-cart" viewBox="0 0 25 25">
+        <path d="M20 7.5C20.3866 7.5 20.7 7.1866 20.7 6.8V4.7H22.8C23.1866 4.7 23.5 4.3866 23.5 4C23.5 3.6134 23.1866 3.3 22.8 3.3H20.7V1.2C20.7 0.813401 20.3866 0.5 20 0.5C19.6134 0.5 19.3 0.813401 19.3 1.2V3.3H17.2C16.8134 3.3 16.5 3.6134 16.5 4C16.5 4.3866 16.8134 4.7 17.2 4.7L19.3 4.7V6.8C19.3 7.1866 19.6134 7.5 20 7.5Z" fill="currentColor"></path>
+        <path d="M9.6409 21.4286C9.6409 22.0203 9.16121 22.5 8.56948 22.5C7.97774 22.5 7.49805 22.0203 7.49805 21.4286C7.49805 20.8369 7.97774 20.3572 8.56948 20.3572C9.16121 20.3572 9.6409 20.8369 9.6409 21.4286Z" fill="currentColor"></path>
+        <path d="M17.5022 21.4286C17.5022 22.0203 17.0225 22.5 16.4308 22.5C15.8391 22.5 15.3594 22.0203 15.3594 21.4286C15.3594 20.8369 15.8391 20.3572 16.4308 20.3572C17.0225 20.3572 17.5022 20.8369 17.5022 21.4286Z" fill="currentColor"></path>
+        <path d="M14.7857 6.07143C15.1802 6.07143 15.5 6.39123 15.5 6.78571C15.5 7.1802 15.1802 7.5 14.7857 7.5H7.73928L9.14643 13.9286H18.0714L19.8728 8.97064C19.9755 8.6881 20.2439 8.5 20.5446 8.5C21.0405 8.5 21.3857 8.99283 21.2162 9.45895L19.2429 14.8857C19.1393 15.1679 18.8714 15.3571 18.5714 15.3571H8.21429C7.625 15.3571 7.14286 15.8393 7.14286 16.4286C7.14286 17.0179 7.625 17.5 8.21429 17.5H18.3929C18.7857 17.5 19.1071 17.8214 19.1071 18.2143C19.1071 18.6071 18.7857 18.9286 18.3929 18.9286H8.21429C6.83571 18.9286 5.71429 17.8071 5.71429 16.4286C5.71429 15.2286 6.56429 14.2214 7.69643 13.9821L5.49643 3.92857H3.21429C2.82143 3.92857 2.5 3.60714 2.5 3.21429C2.5 2.82143 2.82143 2.5 3.21429 2.5H6.07143C6.40714 2.5 6.69643 2.73214 6.77143 3.06071L7.42857 6.07143H14.7857Z" fill="currentColor"></path>
+      </symbol>
+      <symbol id="icon-quick-view" viewBox="0 0 25 25">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20.2608 12.8316C18.6926 15.6258 15.7187 17.3616 12.501 17.3616C9.28133 17.3616 6.30739 15.6258 4.73917 12.8316C4.61839 12.6146 4.61839 12.3852 4.73917 12.1684C6.30739 9.37422 9.28133 7.6386 12.501 7.6386C15.7187 7.6386 18.6926 9.37422 20.2608 12.1684C20.3837 12.3852 20.3837 12.6146 20.2608 12.8316ZM21.2626 11.6144C19.4924 8.45959 16.1352 6.5 12.501 6.5C8.8648 6.5 5.50764 8.45959 3.73742 11.6144C3.42086 12.1773 3.42086 12.8227 3.73742 13.3852C5.50764 16.54 8.8648 18.5 12.501 18.5C16.1352 18.5 19.4924 16.54 21.2626 13.3852C21.5791 12.8227 21.5791 12.1773 21.2626 11.6144ZM12.501 14.8356C13.7985 14.8356 14.8544 13.7879 14.8544 12.4999C14.8544 11.2119 13.7985 10.1642 12.501 10.1642C11.2015 10.1642 10.1456 11.2119 10.1456 12.4999C10.1456 13.7879 11.2015 14.8356 12.501 14.8356ZM12.501 9.02562C10.5684 9.02562 8.9981 10.5843 8.9981 12.4999C8.9981 14.416 10.5684 15.974 12.501 15.974C14.4316 15.974 16.0019 14.4159 16.0019 12.4999C16.0019 10.5843 14.4316 9.02562 12.501 9.02562Z" fill="currentColor"></path>
+      </symbol>
+    </svg>
+
+    <dialog class="product-preview" aria-labelledby="preview-title" closedby="any">
+      <form method="dialog">
+        <button class="close-dialog" aria-label="Close quick view">&times;</button>
+      </form>
+      <div class="preview-content">
+        <img alt="" />
+        <div>
+          <h2 id="preview-title"></h2>
+          <p class="preview-price"></p>
+          <button type="button" class="preview-add">Add to cart</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="cart-drawer" aria-labelledby="cart-title" closedby="any">
+      <form method="dialog">
+        <button class="close-dialog" aria-label="Close cart">&times;</button>
+      </form>
+      <h2 id="cart-title">Your cart</h2>
+      <ul class="cart-items"></ul>
+      <p class="cart-summary" aria-live="polite"></p>
+      <form method="dialog">
+        <button class="continue-shopping">Continue shopping</button>
+      </form>
+    </dialog>
+
+    <template id="cart-item">
+      <li>
+        <img alt="" />
+        <div>
+          <strong></strong>
+          <p></p>
+          <button class="decrease" type="button" aria-label="Decrease quantity">&minus;</button>
+          <output></output>
+          <button class="increase" type="button" aria-label="Increase quantity">+</button>
+        </div>
+      </li>
+    </template>
   </body>
 </html>

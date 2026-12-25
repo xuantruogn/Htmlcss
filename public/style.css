@@ -35,10 +35,265 @@ a:hover, a:active {
     color: var(--color-link-hover);
 }
 
+.xo-header {
+    position: fixed;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    transition: transform 0.3s ease;
+    border: 1px solid;
+}
+.header-hide {
+    transform: translateY(-100%);
+}
+
+.xo-header:hover,
+.xo-header.header-show {
+    color:#000000;
+    background-color:#ffffff;
+}
+
+.xo-header:hover .xo-logo-1,
+.xo-header.header-show .xo-logo-1 {
+    display: none;
+}
+
+.xo-header:hover .xo-logo-2,
+.xo-header.header-show .xo-logo-2 {
+    display: block;
+}
+
+
+.xo-header-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+}
+
+.xo-header-left a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.xo-header-left summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.xo-header-left > details {
+    align-self: stretch;
+}
+
+.xo-header-left > details > summary {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.xo-header-left summary::after {
+    content: "";
+    display: inline-block;
+    width: 0.45em;
+    height: 0.45em;
+    margin-left: 0.5em;
+    vertical-align: 0.2em;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.xo-header-left details[open] > summary::after {
+    transform: rotate(225deg);
+    vertical-align: 0;
+}
+
+.xo-header-left details[open] > summary {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+.shopall-dropdown, .theme-panel {
+    position: absolute;
+    z-index: 10;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 100vh;
+    overflow-y: auto;
+    display: grid;
+    gap: 2rem;
+    padding: 2rem 2.5%;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border-block: 1px solid;
+}
+
+.search-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    padding: 2rem;
+    display: none;
+}
+
+.search-panel.active {
+    display: block;
+}
+
+.shopall-dropdown {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto;
+    row-gap: 0.75rem;
+}
+
+.shop-panel {
+    grid-row: span 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr;
+    grid-auto-flow: column;
+    gap: 1rem 2rem;
+}
+
+.shop-panel > a {
+    grid-column: 1 / -1;
+}
+
+.shop-panel p, .shop-panel ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.shop-panel p, .shop-panel > a {
+    font-weight: var(--weight-semibold);
+}
+
+.shop-panel li + li, .meantpn a + a {
+    margin-top: 0.5rem;
+}
+
+.shopall-dropdown > img, .img-header-2 img {
+    display: block;
+    width: 100%;
+    max-height: 18rem;
+    object-fit: cover;
+}
+
+.shopall-dropdown > span, .img-header-2 span {
+    font-size: 0.875rem;
+}
+
+.theme-panel {
+    grid-template-columns: 1fr 2fr 1.5fr;
+}
+
+.theme-panel-right label, .meantpn a {
+    display: block;
+}
+
+.theme-panel-right label {
+    cursor: pointer;
+    margin-bottom: 0.75rem;
+}
+
+.theme-panel-right input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.theme-panel-right input:focus-visible + label {
+    outline: 2px solid currentColor;
+}
+
+.theme-panel-right input:checked + label {
+    font-weight: var(--weight-semibold);
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+.meantpn {
+    display: none;
+}
+
+.theme-panel:has(#tpn1:checked) .meantpn:nth-child(1),
+.theme-panel:has(#tpn2:checked) .meantpn:nth-child(2),
+.theme-panel:has(#tpn3:checked) .meantpn:nth-child(3) {
+    display: block;
+}
+
+.xo-header-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 3.5rem;
+    padding-right: 1.25rem;
+    color: var(--hero-text);
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.xo-header:hover .xo-header-right,
+.xo-header.header-show .xo-header-right {
+    color: var(--color-text);
+}
+
+.xo-header-right button,
+.xo-header-right select {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.xo-header-right button {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.xo-header-right button img {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.xo-header:hover .xo-header-right img,
+.xo-header.header-show .xo-header-right img {
+    filter: brightness(0);
+}
+
+.xo-header-right select:hover {
+    background-color: #b8b8b84d;
+}
+
+.xo-header-right option {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.xo-header-right .cart span {
+    font-size: 0.875rem;
+    opacity: 0.8;
+}
+
 .hero {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     height: 100vh;
+    z-index: 1;
     min-height: 24rem;
 }
 
@@ -83,7 +338,7 @@ a:hover, a:active {
     left: 50%;
     transform: translateX(-50%);
     padding: var(--button-padding);
-    border: 1px solid black;
+    border: 1px solid;
     border-radius: var(--button-radius);
     background-color: var(--button-bg);
     color: var(--button-text);
@@ -94,12 +349,6 @@ a:hover, a:active {
     cursor: pointer;
 }
 
-.hero > div > button:hover,
-.hero > div > button:focus-visible {
-    background-color: var(--button-text);
-    color: var(--button-bg);
-}
-
 .feature {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -107,11 +356,220 @@ a:hover, a:active {
     padding: 3.5% 2.5%;
 }
 
+.feature > div {
+    position: relative;
+    overflow: clip;
+}
+
+.feature > div > img:nth-of-type(2) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.product-actions {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3125rem;
+    transform: translateX(calc(100% + 2rem));
+    transition: transform 0.3s ease;
+}
+
+.product-actions.active,
+.feature > div:focus-within .product-actions {
+    transform: translateX(0);
+}
+
+.product-actions button {
+    display: grid;
+    place-items: center;
+    padding: 0.3125rem;
+    border: 1px solid var(--color-border);
+    background: var(--button-bg);
+    color: var(--button-text);
+    cursor: pointer;
+}
+
+button {
+    --hover-bg: var(--color-text);
+    --hover-text: var(--button-bg);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transition: color 0.2s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.preview-add,
+.continue-shopping {
+    --hover-bg: var(--button-bg);
+    --hover-text: var(--button-text);
+}
+
+button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 0;
+    height: 100%;
+    background-color: var(--hover-bg);
+    z-index: -1;
+    pointer-events: none;
+    transition: width 0.2s cubic-bezier(0.77, 0, 0.175, 1),
+                left 0.2s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+button:not(.quick-view):hover::before,
+button.quick-view.active::before {
+    left: 0;
+    width: 100%;
+    transition-property: width;
+}
+
+button:not(.quick-view):hover,
+button.quick-view.active {
+    color: var(--hover-text);
+}
+
+.xo-header-right button:hover img {
+    filter: brightness(0) invert(1);
+}
+
+button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-actions,
+    button,
+    button::before {
+        transition: none;
+    }
+}
+
+body:has(.product-preview[open], .cart-drawer[open]) {
+    overflow: hidden;
+}
+
+.product-preview,
+.cart-drawer {
+    border: 0;
+    padding: 0;
+    color: var(--color-text);
+    background: var(--color-background);
+    max-width: 100%;
+    max-height: 100dvh;
+}
+
+.product-preview::backdrop,
+.cart-drawer::backdrop {
+    background: rgb(0 0 0 / 38%);
+}
+
+.close-dialog {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.75rem;
+    background: var(--button-bg);
+    border: 0;
+    cursor: pointer;
+}
+
+.product-preview {
+    width: min(48rem, 92vw);
+    max-height: 90dvh;
+}
+
+.preview-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.preview-content img {
+    width: 100%;
+    max-height: 80dvh;
+    object-fit: cover;
+}
+
+.preview-content > div,
+.cart-drawer {
+    padding: 2rem;
+}
+
+.preview-content h2,
+.cart-drawer h2 {
+    font: 400 1.625rem/1.2 var(--font-heading);
+    margin: 0 0 1.5rem;
+}
+
+.preview-add,
+.continue-shopping {
+    width: 100%;
+    border: 0;
+    background: var(--button-text);
+    color: var(--button-bg);
+    padding: var(--button-padding);
+    cursor: pointer;
+}
+
+.cart-drawer {
+    margin: 0 0 0 auto;
+    width: min(27rem, 100%);
+    height: 100dvh;
+}
+
+.cart-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cart-items li {
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--color-border);
+    padding: 1rem 0;
+    font-size: 0.875rem;
+}
+
+.cart-items button {
+    background: none;
+    border: 1px solid var(--color-border);
+    width: 2.25rem;
+    height: 2.25rem;
+    cursor: pointer;
+}
+
+.cart-items output {
+    display: inline-block;
+    text-align: center;
+    min-width: 2.5rem;
+}
+
+.cart-summary {
+    border-top: 1px solid var(--color-border);
+    padding-top: 1.25rem;
+}
+
 .feature img {
     width: 100%;
     overflow: hidden;
-    border: 1px solid black;
     object-fit: cover;
+    border: 1px solid black;
+    border-right: 0;
 }
 
 .feature a {
@@ -120,6 +578,8 @@ a:hover, a:active {
 
 .feature > h1 {
     grid-column: 1 / -1;
+    text-align: center;
+    color: var(--color-link);
 }
 
 .collection {
@@ -142,15 +602,16 @@ a:hover, a:active {
     color: #8b7d7d;
     gap: 1.25rem;
     padding: 6% 6% 6rem;
+    border: 1px solid;
 }
 
 .main-collection-left > button {
     position: absolute;
     bottom: 5%;
-    left: 50%;
+    left: 15%;
     transform: translate(-50%);
     padding: var(--button-padding);
-    border: 1px solid black;
+    border: 1px solid;
     border-radius: var(--button-radius);
     background-color: var(--button-bg);
     color: var(--button-text);
@@ -188,11 +649,13 @@ a:hover, a:active {
 .main-collection-right {
     position: relative;
     overflow: hidden;
+    border: 1px solid;
+    border-left: 0;
 }
 
 .main-collection-right img {
+    display: block;
     width: 100%;
-    height: 90vh;
     overflow: hidden;
     object-fit: cover;
 }
@@ -201,7 +664,7 @@ a:hover, a:active {
     position: absolute;
     bottom: 10%;
     left: 15%;
-    translate: transform(-50%);
+    transform: translateX(-50%);
     text-align: center;
     font-family: var(--font-heading);
     font-size: var(--size-hero);
@@ -364,6 +827,29 @@ a:hover, a:active {
 
 .nature {
     position: relative;
+    overflow: hidden;
+}
+
+.nature-prev,
+.nature-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nature-prev {
+    left: 2%;
+}
+
+.nature-next {
+    right: 2%;
 }
 
 .nature-background {
@@ -374,8 +860,14 @@ a:hover, a:active {
 .nature-list {
     position: relative;
     display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
+     transition: transform 0.5s cubic-bezier(0, 0, 0.3, 1);
+    cursor: grab;
+    user-select: none;
+}
+
+.nature-list.dragging {
+    transition: none;
+    cursor: grabbing;
 }
 
 .nature-item {
@@ -413,7 +905,7 @@ a:hover, a:active {
     left: 5%;
     bottom: 4%;
     padding: var(--button-padding);
-    border: 1px solid black;
+    border: 1px solid;
     border-radius: var(--button-radius);
     background-color: var(--button-bg);
     color: var(--button-text);
@@ -452,21 +944,22 @@ a:hover, a:active {
 .warning-right {
     display: grid;
     width: 50%;
-    align-content: center;
+    align-content: start;
     justify-items: start;
     gap: 2rem;
     padding: 5%;
+    margin: 5rem;
 }
 
 .warning-right > button {
     padding: 12px 24px;
-    border: 1px solid black;
+    border: 1px solid;
     background-color: var(--color-background);
     cursor: pointer;
 }
 
 .warning h2 {
-    width: 40%;
+    width: 50%;
     margin: 0;
     font-family: var(--font-heading);
     font-size: 2.5rem;
@@ -475,30 +968,56 @@ a:hover, a:active {
     color: black;
 }
 
+.warning p {
+    width: 60%;
+    margin-bottom: 2rem;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: var(--weight-regular);
+    line-height: 1.2;
+    color: rgb(121, 109, 109);
+}
+
 .feedback {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     grid-auto-flow: column;
-    gap: 1rem;
     width: 100%;
-    height: 100svh;
-    margin-top: 60px;
-    margin bottom: 60px;
+    height: 100%;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+.fb-left {
+    border: 1px solid;
+    border-right: 0;
 }
 .fb-right {
-    margin: 2px;
+  border: 1px solid;
+
+}
+.accountfeedback {
+  border: 1px solid;
+  border-top: 0;
+  border-right: 0;
+}
+
+.fb-right {
+    padding: 2rem;
 }
 
 .feedback .fb-right {
     grid-row: span 2;
     height: auto;
-    align-self: center;
+    align-self: stretch;
+    overflow: hidden;
 }
 .account img {
-    displayL: block;
+    display: block;
+    width: 100%;
     object-fit: cover;
-    overflow: hidden;
+    overflow: none;
 }
 
 .accountfeedback {
@@ -528,6 +1047,7 @@ a:hover, a:active {
 
 .accountfeedback > span {
     font-size: 0.8125rem;
+    width: 50%;
     color: #41382c;
 }
 
@@ -535,4 +1055,215 @@ a:hover, a:active {
     margin: 0;
     font-size: 1.25rem;
     line-height: 1.2;
+}
+
+
+.fb-right img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.feedback-controls {
+    grid-column: 3;
+    align-self: end;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.feedback-controls button {
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.social > h1 {
+    margin: 10px;
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: var(--weight-regular);
+    line-height: 1.2;
+    color: var(--color-link);
+}
+
+.social-img, .offer {
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.social-img img:not(:last-child),
+.offer > div:not(:last-child) {
+    border-right: 1px solid var(--color-border);
+}
+
+.social-img {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.social-img img {
+    width: 100%;
+    padding: 10px 10px;
+    object-fit: cover;
+}
+
+.offer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+
+.o1, .o2, .o3 {
+    height: 10rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.social a {
+    font-weight: var(--weight-semibold);
+    color: var(--color-link);
+}
+
+.offer > div > h2 {
+    margin: 10px;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: var(--weight-regular);
+    line-height: 1.2;
+    color: black;
+}
+
+.offer > div > p {
+    margin: 10px;
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: var(--weight-regular);
+    line-height: 1.2;
+    color: rgb(121, 107, 107);
+}
+
+.xo-footer {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    background-color: #84c2f0;
+    color: white;
+    font-size: 1rem;
+}
+
+.footer-left {
+    grid-row: span 2;
+    padding: 3.75rem 1.25rem 2.5rem;
+    border-right: 1px solid;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.footer-info img {
+    width: 11.625rem;
+}
+
+.footer-info address {
+    font-style: normal;
+}
+
+.footer-right {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 3.75rem 4.55% 6.25rem;
+}
+
+.footer-menu h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.footer-menu ul, .footer-info p {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-menu li {
+    padding-bottom: 0.75rem;
+}
+
+.xo-footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-menu a {
+    color: #ffffffb3;
+}
+
+.xo-footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    padding: 0 4.55% 2.5rem;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+}
+
+.footer-social {
+    gap: 0.625rem;
+}
+
+.footer-social img {
+    width: 2.8125rem;
+    aspect-ratio: 1;
+    padding: 0.9rem;
+    border: 1px solid #ffffff33;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.none-footer {
+    grid-column: 1 / -1;
+    height: 4.5rem;
+    border-top: 1px solid white;
+}
+
+.reveal {
+    opacity: 0;
+    transform:  translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
 }

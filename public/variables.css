@@ -1,10 +1,11 @@
 :root {
     --color-background: #ffffff;
     --color-text: #000000;
-    --color-link: #000000;
+    --color-link: #685e5e;
     --color-link-hover: #78c9b6;
+    --color-border: #b8b8b8;
     --hero-text: #ffffff;
-    --hero-shade: rgb(0 0 0 / 22%);
+    --hero-shade: transparent;
     --button-bg: #fff;
     --button-text: #111;
     --button-radius: 0;
@@ -14,7 +15,7 @@
     --font-heading: "Tenor Sans", Arial, sans-serif;
     --size-body: 1rem;
     --size-hero: 2rem;
-    --size-button: 0.875rem;
+    --size-button: 1.125rem;
     --weight-regular: 400;
     --weight-semibold: 600;
 }
