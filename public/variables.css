@@ -1,20 +1,21 @@
 :root {
-    --color-background: #41382c;
-    --color-text: #f8fcfd;
-    --color-link: #a1b3c2;
-    --color-link-hover: #5fb4a0;
-    --hero-text: #fff;
-    --hero-shade: rgb(0 0 0 / 22%);
+    --color-background: #ffffff;
+    --color-text: #000000;
+    --color-link: #685e5e;
+    --color-link-hover: #78c9b6;
+    --color-border: #b8b8b8;
+    --hero-text: #ffffff;
+    --hero-shade: transparent;
     --button-bg: #fff;
     --button-text: #111;
     --button-radius: 0;
+    --button-padding: 0.85em 1.7em;
 
     --font-body: "Inter", Arial, sans-serif;
     --font-heading: "Tenor Sans", Arial, sans-serif;
     --size-body: 1rem;
     --size-hero: 2rem;
-    --size-button: 0.875rem;
+    --size-button: 1.125rem;
     --weight-regular: 400;
     --weight-semibold: 600;
-
 }
