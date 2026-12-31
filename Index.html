@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Xo Line</title>
+    <title>XO Line</title>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Tenor+Sans&amp;display=swap" />
     <link rel="stylesheet" href="public/variables.css" />
@@ -14,7 +14,7 @@
   <body>
     <div class="xo-content">
       <header class="xo-header">
-        <nav class="xo-header-left">
+        <nav class="xo-header-left" id="header-nav">
           <details class="shop-menu" name="header-menu">
             <summary>Shop all</summary>
             <div class="shopall-dropdown">
@@ -121,6 +121,7 @@
             <span>(0)</span>
           </button>
         </div>
+        <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="header-nav">&#9776;</button>
         <div class="search-panel">
             <input type="search" placeholder="Search for your thing..." />
         </div>
@@ -420,29 +421,37 @@
 
           <div class="bestseller-bottom">
             <div class="meanbsl">
-              <img class="bsl-nature" src="public/Images/Products/gel-cream_5.jpg" alt="" />
-              <img class="bsl-nature" src="public/Images/Products/gel-cream-1.jpg" alt="" hidden />
+              <div class="bsl-images">
+                <img class="bsl-nature active" src="public/Images/Products/gel-cream_5.jpg" alt="" />
+                <img class="bsl-nature" src="public/Images/Products/gel-cream-1.jpg" alt="" />
+              </div>
               <span><a href="https://xo-line.myshopify.com/products/randicuer-body-meta">HYDRA GLOW GEL CREAM</a></span>
               <span>$94.00</span>
             </div>
 
             <div class="meanbsl">
-              <img class="leave" src="public/Images/Products/hairwash-5.jpg" alt="" />
-              <img class="leave" src="public/Images/Products/hairwash-6.jpg" alt="" hidden />
+              <div class="bsl-images">
+                <img class="leave active" src="public/Images/Products/hairwash-5.jpg" alt="" />
+                <img class="leave" src="public/Images/Products/hairwash-6.jpg" alt="" />
+              </div>
               <span><a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a></span>
               <span>$34.00</span>
             </div>
 
             <div class="meanbsl">
-              <img class="diamond" src="public/Images/Products/hairwash-7.jpg" alt="" />
-              <img class="diamond" src="public/Images/Products/hairwash-5.jpg" alt="" hidden />
+              <div class="bsl-images">
+                <img class="diamond active" src="public/Images/Products/hairwash-7.jpg" alt="" />
+                <img class="diamond" src="public/Images/Products/hairwash-5.jpg" alt="" />
+              </div>
               <span><a href="https://xo-line.myshopify.com/products/flannel-flower-balm">FLANNEL FLOWER HAIR WASH</a></span>
               <span>$34.00</span>
             </div>
 
             <div class="meanbsl">
-              <img class="sopie" src="public/Images/Products/small-perfume-4.jpg" alt="" />
-              <img class="sopie" src="public/Images/Products/small-perfume-5.jpg" alt="" hidden />
+              <div class="bsl-images">
+                <img class="sopie active" src="public/Images/Products/small-perfume-4.jpg" alt="" />
+                <img class="sopie" src="public/Images/Products/small-perfume-5.jpg" alt="" />
+              </div>
               <span><a href="https://xo-line.myshopify.com/search?q=Rozu+Large+Perfume">ROZU LARGE PERFUME</a></span>
               <span>$324.00</span>
             </div>
@@ -656,5 +665,6 @@
         </div>
       </li>
     </template>
+    <button class="back-to-top">↑</button>
   </body>
 </html>
